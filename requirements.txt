@@ -1,0 +1,7 @@
+cffi==2.0.0
+charset-normalizer==3.4.4
+pdfminer.six==20251107
+pycparser==2.23
+lxml==6.0.2
+pymupdf==1.26.6
+pywin32==311

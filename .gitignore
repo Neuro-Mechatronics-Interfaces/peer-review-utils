@@ -1,0 +1,10 @@
+*.pyc
+*__pycache__/
+.venv/
+.vscode/
+.DS_Store
+thumbs.db
+ipynb_checkpoints
+*.asv
+in
+out

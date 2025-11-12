@@ -1,0 +1,34 @@
+Page 2, Paragraph 16 (Line 3): Do they make claims on the neurodevelopmental timeline, are they citing it
+
+Page 2, Paragraph 16 (Line 6): Subcortically-generated movement?
+
+Page 2, Paragraph 16 (Line 9): What is somatotopic temporal precision, and how defined
+
+Page 2, Paragraph 16 (Line 10): Must be in chronic implanted animals but need to confirm
+
+Page 2, Paragraph 16 (Line 12): But no EMG?
+
+Page 2, Paragraph 16 (Line 13): Are they using DeepLabCut or accelerometer or other to quantify REM twitches?
+
+Page 3, Paragraph 17 (Line 9): Actually Young et al (2012) found that after bicuculline infusion, they were able to drive motor twitches by ICMS in M1 at PND 13, suggesting that sufficient efferent connections do exist at least at that time-point. The ICMS mapping in practice is also extremely sensitive to the dosage of xylazine and other anesthetics administered during the procedure. In this reviewer’s experience, the quality (and extent of the motor territory) of the mapping varies from batch to batch. I think a qualified statement here could still leverage the citation, I just am not personally convinced it’s that cut and dry.
+
+Page 5, Paragraph 22 (Line 6): Seems like there would be room here to schematically depict indicators of activity related to each of the epochs described in B that highlight the changes in somatotopic temporal precision, alongside any signal used to define the epochs
+
+Page 5, Paragraph 22 (Line 45): Double-check the reference numbering it looks like it got shifted off by 1.
+
+Page 1, Paragraph 22 (Line 2): What does the red dot denote?
+
+Page 5, Paragraph 22 (Line 21): Really appreciate this, but it would be excellent if the distinction between “Quiet Wake” and “Active Wake” could be annotated in the “Wake” epoch, for example using a bar to indicate sub-epochs within the “Wake” display.
+
+Page 5, Paragraph 22 (Line 25): Somewhat confusing- were rats housed in constant lights-on condition?
+
+Page 5, Paragraph 22 (Line 25): I assume this is the value for P12-P24 recordings, for roughly 9-12 animals depending on which age the individual animal was on-study for. I was a little confused reading it this way at first, maybe a single value (even if approximate) would be better than a range here, which kind of implies a per-animal duration of recordings.
+
+Page 5, Paragraph 22 (Line 27): How is quiet vs active wake defined
+
+Page 6, Paragraph 33 (Line 7): Is it expected that spike rates during wake state is lower than during REM or NREM sleep? Given that Fig. 1B indicates stratification between Quiet Wake and Active Wake, would it make sense to apply that same stratification in this analysis?
+
+Page 3, Paragraph 33 (Line 42): from
+
+Page 12, Paragraph 136 (Line 30): This is truly a minor technical detail, but when dealing in counts as would arise from a Poisson process, one should use the Fano factor to describe the ratio of dispersion to the mean based on expected statistical properties of the Poisson distribution. The ratio between standard deviation and mean (coefficient of variation) should be used when dealing with the inter-event intervals of a Poisson process, which arise from an exponential distribution.
+
